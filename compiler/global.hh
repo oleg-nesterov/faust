@@ -564,6 +564,8 @@ struct global {
     xtended* gAcoshPrim;
     xtended* gAtanhPrim;
 
+    Tree gInternalEnv;
+
     // Signals
     Sym BOXIDENT;
     Sym BOXCUT;

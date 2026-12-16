@@ -76,6 +76,7 @@
 #include "timing.hh"
 #include "tlib.hh"
 #include "tree.hh"
+#include "internalprim.hh"
 
 #ifdef _WIN32
 #pragma warning(disable : 4996)
@@ -777,6 +778,8 @@ void global::init()
     NIL  = symbol("nil");
     // Predefined nil tree
     nil = tree(NIL);
+
+    gInternalEnv = mkInternalEnv();
 
     PROCESS = symbol("process");
 
